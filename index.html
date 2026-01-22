@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Прогноз погоди</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="weather-bg" id="weatherBg"></div>
+  <div class="content">
+    <h1>Прогноз погоди</h1>
+    <form id="cityForm">
+      <input id="cityInput" placeholder="Введіть місто" required>
+      <select id="languageSelect">
+        <option value="uk">Українська</option>
+        <option value="en">English</option>
+        <option value="ja">日本語</option>
+        <option value="fr">Le français</option>
+      </select>
+      <select id="daysSelect">
+        <option value="3">3 дні</option>
+        <option value="5">5 днів</option>
+        <option value="7" selected>7 днів</option>
+      </select>
+      <button>Показати</button>
+    </form>
+    <div class="cards" id="weatherCards"></div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
